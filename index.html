@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web with Javascript - Simple Calculator</title>
+    <link rel="stylesheet" href="main.css">
+
+    <!-- Script for Javascript -->
+    <script src="main.js" defer></script>
+</head>
+
+
+<body>
+    <div class="container-form">
+        <h1 class="title-form">Simple Calculator</h1>
+        <h2 id="welcome-message"></h2>
+
+        <div class="container-input">
+            <input type="text" name="bil_1" id="bil1" placeholder="Bilangan Pertama" class="input-form"><br>
+            <input type="text" name="bil_2" id="bil2" placeholder="Bilangan Kedua" class="input-form"><br>
+        </div>
+
+        <div class="container-option">
+            <div class="option-mathematics">
+                <input type="radio" name="option-mathematics" id="tambah" value="tambah" class="option-radio-form"
+                    checked>
+                <label for="tambah">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                        class="icon-plus radio-option-mathematics">
+                        <path
+                            d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                        class="icon-plus radio-option-mathematics checked">
+                        <path
+                            d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z" />
+                    </svg>
+                </label>
+            </div>
+            <div class="option-mathematics">
+                <input type="radio" name="option-mathematics" id="kurang" value="kurang" class="option-radio-form">
+                <label for="kurang">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                        class="icon-multiply radio-option-mathematics">
+                        <path
+                            d="M96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                        class="icon-multiply radio-option-mathematics checked">
+                        <path
+                            d="M96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320z" />
+                    </svg>
+                </label>
+            </div>
+            <div class="option-mathematics">
+                <input type="radio" name="option-mathematics" id="kali" value="kali" class="option-radio-form">
+                <label for="kali">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                        class="icon-multiply radio-option-mathematics">
+                        <path
+                            d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                        class="icon-multiply radio-option-mathematics checked">
+                        <path
+                            d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z" />
+                    </svg>
+                </label>
+            </div>
+            <div class="option-mathematics">
+                <input type="radio" name="option-mathematics" id="bagi" value="bagi" class="option-radio-form">
+                <label for="bagi">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                        class="icon-divide radio-option-mathematics">
+                        <path
+                            d="M320 112C350.9 112 376 137.1 376 168C376 198.9 350.9 224 320 224C289.1 224 264 198.9 264 168C264 137.1 289.1 112 320 112zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM264 472C264 441.1 289.1 416 320 416C350.9 416 376 441.1 376 472C376 502.9 350.9 528 320 528C289.1 528 264 502.9 264 472z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"
+                        class="icon-divide radio-option-mathematics checked">
+                        <path
+                            d="M320 112C350.9 112 376 137.1 376 168C376 198.9 350.9 224 320 224C289.1 224 264 198.9 264 168C264 137.1 289.1 112 320 112zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM264 472C264 441.1 289.1 416 320 416C350.9 416 376 441.1 376 472C376 502.9 350.9 528 320 528C289.1 528 264 502.9 264 472z" />
+                    </svg>
+                </label>
+            </div>
+        </div>
+
+        <button type="submit" onclick="operationMathematics()" class="button-form">
+            Hasil
+        </button>
+
+        <div class="container-result">
+            <input type="text" name="result" id="result" placeholder="Hasil Operasi Matematika" class="result-form"
+                readonly>
+        </div>
+    </div>
+</body>
+
+</html>

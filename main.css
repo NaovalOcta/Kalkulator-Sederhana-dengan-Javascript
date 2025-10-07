@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0f0f0;
+}
+
+#welcome-message {
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+
+    margin-bottom: 24px;
+}
+
+.radio-option-mathematics {
+    display: inline-block;
+    width: 34px;
+    height: 100%;
+    fill: currentColor;
+}
+
+.radio-option-mathematics.checked {
+    display: inline-block;
+    width: 34px;
+    height: 100%;
+    fill: #007bff;
+}
+
+.container-form {
+    width: 25%;
+    padding: 30px;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container-form .title-form {
+    font-size: 36px;
+    font-weight: 600;
+    color: #333;
+
+    margin-bottom: -20px;
+}
+
+.container-form .container-input {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container-form .container-input input {
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.container-form .container-input input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.container-option {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.option-mathematics {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.option-mathematics input[type='radio'] {
+    appearance: none;
+    cursor: pointer;
+}
+
+.option-mathematics .radio-option-mathematics.checked {
+    display: none;
+}
+
+.option-mathematics label {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.option-mathematics input[type='radio']:checked+label .radio-option-mathematics {
+    display: none;
+}
+
+.option-mathematics input[type='radio']:checked+label .radio-option-mathematics.checked {
+    display: inline-block;
+}
+
+.button-form {
+    width: 80%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: #007bff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.container-result {
+    width: 80%;
+}
+
+.container-result .result-form {
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    background: #e9ecef;
+    text-align: center;
+}
